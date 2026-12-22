@@ -1,5 +1,5 @@
 // Bewaart het zakboekje op het toestel, zodat het ook zonder internet opent.
-const CACHE = 'zakboekje-8e49c5e8a7df';
+const CACHE = 'zakboekje-9ae31d0730f1';
 const FILES = ["./", "manifest.webmanifest", "barlow-latin-400-normal.woff2", "barlow-latin-500-normal.woff2", "barlow-latin-600-normal.woff2", "barlow-semi-condensed-latin-600-normal.woff2", "barlow-semi-condensed-latin-700-normal.woff2", "icoon-180.png", "icoon-192.png", "icoon-512.png", "logo-horseball.png", "logo-psv.png"];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE)
