@@ -1,6 +1,6 @@
 // Bewaart het zakboekje op het toestel, zodat het ook zonder internet opent.
-const CACHE = 'zakboekje-113ac57282e4';
-const FILES = ["./", "manifest.webmanifest", "barlow-latin-400-normal.woff2", "barlow-latin-500-normal.woff2", "barlow-latin-600-normal.woff2", "barlow-semi-condensed-latin-600-normal.woff2", "barlow-semi-condensed-latin-700-normal.woff2", "icoon-180.png", "icoon-192.png", "icoon-512.png", "logo-horseball.png", "logo-psv.png"];
+const CACHE = 'zakboekje-0b8abf18e04a';
+const FILES = ["./", "manifest.webmanifest", "barlow-latin-400-normal.woff2", "barlow-latin-500-normal.woff2", "barlow-latin-600-normal.woff2", "barlow-semi-condensed-latin-600-normal.woff2", "barlow-semi-condensed-latin-700-normal.woff2", "icoon-180.png", "icoon-192.png", "icoon-512.png", "logo.png"];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE)
     .then(c => c.addAll(FILES.map(f => new Request(f, {cache: 'reload'}))))
